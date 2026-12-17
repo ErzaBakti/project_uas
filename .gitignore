@@ -1,0 +1,10 @@
+# Hasil kompilasi CMake & Qt (tidak perlu di-commit/dikirim)
+/build/
+/builds/
+*.user
+*.exe
+*.obj
+*.o
+*.dll
+moc_*.cpp
+ui_*.h
